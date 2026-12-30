@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="_fwGRgC2-ffxS6uIt67e0uzvwGe6RCOVmnLpRwVEyDA" />
+
 # PNU 학사 비서 공용 지식 베이스
 
 ## 1. 공통 규정 및 취업 가이드
